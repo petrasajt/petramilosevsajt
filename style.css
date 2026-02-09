@@ -1,0 +1,160 @@
+/* Osnovni font za ceo sajt */
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    margin:0;
+    padding:0;
+}
+
+/* Pozadine po stranicama */
+body.pink {
+    background-color: #ffe3f0;
+    color: #400d2a;
+    background-image: 
+        radial-gradient(white 2px, transparent 2px), /* male zvezdice */
+        radial-gradient(white 1px, transparent 1px), /* još jedan set malih tačaka */
+        repeating-linear-gradient(45deg, rgba(255,255,255,0.1) 0, rgba(255,255,255,0.1) 10px, transparent 10px, transparent 20px); /* linije/oblici */
+    background-size: 
+        50px 50px,   /* razmak između većih zvezdica */
+        20px 20px,   /* razmak između manjih tačkica */
+        40px 40px;   /* veličina linija/oblica */
+}
+
+body.lightblue {
+    background-color: #d6f0ff;
+    color: #0a2239;
+    background-image: 
+        radial-gradient(#ff6b81 5px, transparent 5px), /* veća srca */
+        radial-gradient(#ff9ab3 3px, transparent 3px), /* manja srca */
+        repeating-linear-gradient(-45deg, rgba(255,255,255,0.1) 0, rgba(255,255,255,0.1) 15px, transparent 15px, transparent 30px); /* linije/oblici */
+    background-size: 
+        50px 50px, /* veća srca razmak */
+        25px 25px, /* manja srca razmak */
+        50px 50px; /* linije/oblici */
+}
+
+
+body.lightyellow {
+    background-color: #fff8d6; /* svetlo žuta */
+    color: #4a3c00;
+    background-image: 
+        radial-gradient(#a2d2ff 3px, transparent 3px), /* veće cvetice svetlo plave */
+        radial-gradient(#b5e0ff 2px, transparent 2px), /* manje cvetice svetlo plave */
+        repeating-linear-gradient(60deg, rgba(255,255,255,0.1) 0, rgba(255,255,255,0.1) 15px, transparent 15px, transparent 30px); /* linije/talasi */
+    background-size: 
+        40px 40px, /* razmak veće cvetice */
+        25px 25px, /* razmak manje cvetice */
+        50px 50px; /* linije/talasi */
+}
+
+
+body.lightpurple {
+    background-color: #f3e6ff; /* svetlo ljubičasta */
+    color: #3d0050;
+    background-image: 
+        radial-gradient(white 2px, transparent 2px),  /* veće pahuljice */
+        radial-gradient(white 1px, transparent 1px),  /* manje pahuljice */
+        repeating-linear-gradient(120deg, rgba(255,255,255,0.1) 0, rgba(255,255,255,0.1) 12px, transparent 12px, transparent 24px); /* linije/talasi */
+    background-size: 
+        40px 40px,  /* razmak većih pahuljica */
+        20px 20px,  /* razmak manjih pahuljica */
+        40px 40px;  /* linije/talasi */
+}
+
+
+/* Beli box preko pozadine */
+main {
+    background-color: rgba(255,255,255,0.85); /* providni beli box */
+    padding: 25px 30px;
+    margin: 30px auto;
+    max-width: 900px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Header i footer */
+header, footer {
+    text-align:center;
+    padding:15px;
+    font-size:26px;
+    font-weight:bold;
+    color:white;
+    text-shadow:1px 1px 4px rgba(0,0,0,0.5);
+}
+
+.dugmad {
+    text-align: center;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.dugmad button {
+    background: linear-gradient(135deg, #ffafbd, #ffc3a0); /* lepa boja preliva */
+    border: none;
+    padding: 12px 25px;
+    border-radius: 30px; /* zaobljena */
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.dugmad button:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+    background: linear-gradient(135deg, #ffc3a0, #ffafbd); /* promena preliva na hover */
+}
+
+
+/* Galerija */
+.galerija-box { display:flex; justify-content:center; align-items:center; gap:20px; margin-top:25px; }
+.galerija-box img { width:350px; height:250px; object-fit:cover; border-radius:15px; box-shadow:0 4px 8px rgba(0,0,0,0.3); }
+.galerija-box button { font-size:25px; padding:8px 15px; border:none; border-radius:50%; background-color:#fff; cursor:pointer; }
+.galerija-box button:hover { background-color:#ffe082; }
+
+/* Tekst efekti */
+.bold { font-weight:bold; }
+.italic { font-style:italic; }
+.underline { text-decoration:underline; }
+.colored-red { color:#d7003a; }
+.colored-purple { color:#6a0dad; }
+.colored-orange { color:#ff8c00; }
+
+/* Tabela */
+table { border-collapse:collapse; margin-top:15px; width:80%; }
+table, th, td { border:1px solid #333; }
+th, td { padding:10px; text-align:left; }
+
+/* Glavna slika na stranicama (index, info, o meni) */
+.main-img {
+    width: 100%;        /* prilagodljivo max širini */
+    max-width: 400px;   /* maksimalna širina */
+    height: auto;       /* proporcionalna visina */
+    display: block;
+    margin: 20px auto;  /* centriranje */
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Tri slike raspored u jednom redu */
+.three-img-row {
+    display: flex;
+    justify-content: space-between; /* prva levo, druga centar, treca desno */
+    align-items: center;
+    margin: 20px 0; /* razmak izmedju tabele i slika i spolja */
+}
+
+/* Male slike iste dimenzije */
+.small-img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
